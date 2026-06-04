@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invernadero Inteligente 3D</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="panel">
+    <h2>🌱 Invernadero Inteligente</h2>
+    
+    <div style="margin: 10px 0; padding: 10px; background: #e0e0e0; border-radius: 5px;">
+      <h3>📊 Datos en tiempo real</h3>
+      <p>🌡️ Temperatura interior: <span id="temp">--</span> °C</p>
+      <p>💧 Humedad suelo: <span id="humedad">--</span>%</p>
+      <p>🪟 Modo: <span id="modo">Automático</span></p>
+    </div>
+
+    <div style="margin: 10px 0;">
+      <h3>🎮 Control Manual</h3>
+      <button onclick="abrirVentanas()" style="background: #4CAF50; color: white;">🔓 Abrir ventanas</button>
+      <button onclick="cerrarVentanas()" style="background: #F44336; color: white;">🔒 Cerrar ventanas</button>
+      <button onclick="modoAutomatico()" style="background: #2196F3; color: white;">🤖 Automático</button>
+    </div>
+
+    <div style="margin: 10px 0; font-size: 12px; color: #666;">
+      <p>ℹ️ Estado: <span id="estadoConexion">Conectando...</span></p>
+    </div>
+  </div>
+
+  <canvas id="canvas3d"></canvas>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
